@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+
+[[mods]]
+modId="qol"
+version="${version}"
+displayName="QoL"
+authors="Zimberkik"
+logoFile="qol.png"
+description='''
+§b§lQoL §r§f- мелкие удобства, которые спасают жизнь.
+
+§a✔ §fЗелье §d§l«Все эффекты»§r§f: клавиша выдает пузырёк, бросаешь - появляется зона 2x2 с частицами зачарования.
+§7Зашёл в зону - получил ВСЕ эффекты.
+§5✔ §fМститель: эндермен, который тебя ударил, дохнет на месте.
+
+§7Создано с душой Zimberkik x DeepSeek
+'''
+
+[[dependencies.qol]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.qol]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
